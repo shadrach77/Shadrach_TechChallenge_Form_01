@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Form Tech Challenge</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!-- Centers the form -->
+    <div id="centering-container">
+      <form action="">
+        <div class="form-group" id="form-group-name">
+          <label for="name">Name</label>
+          <input
+            type="text"
+            name="name"
+            id="name"
+            placeholder="e.g., John Doe"
+          />
+        </div>
+
+        <div class="form-group" id="form-group-email">
+          <label for="email">Email</label>
+          <input
+            type="text"
+            name="email"
+            id="email"
+            placeholder="e.g., johndoe@gmail.com"
+          />
+        </div>
+
+        <div class="form-group" id="form-group-gender">
+          <p>Gender</p>
+          <label>
+            <input type="radio" name="gender" value="male" />
+            Male
+          </label>
+          <label>
+            <input type="radio" name="gender" value="female" />
+            Female
+          </label>
+        </div>
+
+        <button id="form-submit-button" type="submit">Save Changes</button>
+      </form>
+    </div>
+  </body>
+  <script src="main.js"></script>
+</html>
